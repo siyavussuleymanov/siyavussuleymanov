@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**siyavussuleymanov/siyavussuleymanov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Salam, mən [Siyavuş]! 👋
 
-Here are some ideas to get you started:
+Mən Frontend sahəsində ilk addımlarımı atan bir həvəskaram. Kodlaşdırma dünyasına olan marağım məni bu sahəyə gətirdi və hər gün yeni nəsə öyrənməyə çalışıram.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Hazırda nə edirəm?
+- 📚 Frontend-in təməllərini (HTML, CSS) öyrənirəm.
+- 💻 İlk kiçik layihələrim üzərində işləyirəm.
+- 🌱 Hər gün GitHub-da aktiv olmağa çalışıram.
+
+### 🛠 Texnoloji alətlərim:
+- Hazırda: HTML5, CSS3 (öyrənmə mərhələsində)
+- Alətlər: VS Code, Git/GitHub
+
+### 📫 Mənimlə əlaqə:
+Suleymanovsiyavus9@gmail.com 
